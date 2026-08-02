@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #0b0b0c;
+  --color-surface: #141414;
+  --color-gold: #c9a961;
+  --color-gold-deep: #a6813d;
+  --color-cream: #f3eee3;
+  --color-muted: #b8b2a3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-cream);
+  font-family: var(--font-body);
+  direction: rtl;
+  text-align: right;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
+
+.hairline {
+  height: 1px;
+  background: linear-gradient(
+    to left,
+    transparent,
+    rgba(201, 169, 97, 0.5),
+    transparent
+  );
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* מצב נגיש: כיבוד prefers-reduced-motion בכל האתר */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--color-gold);
+  color: var(--color-background);
+}
