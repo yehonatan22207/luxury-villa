@@ -34,7 +34,7 @@ export default function Hero() {
         dir="ltr"
         className="relative z-10 mx-auto flex min-h-[calc(100vh-5rem)] w-full max-w-7xl flex-col items-center justify-center gap-10 px-4 py-16 lg:flex-row lg:items-center lg:justify-between lg:gap-8 lg:px-8 lg:py-24"
       >
-        <div dir="rtl" className="flex w-full max-w-xl flex-col items-start gap-6 text-right">
+        <div dir="rtl" className="flex w-full max-w-xl flex-col items-start gap-8 text-right">
           <h1 className="text-4xl leading-[1.15] text-balance sm:text-5xl lg:text-6xl">
             <span className="block text-white">החופשה הפרטית</span>
             <span className="block text-gold">שלכם בצפון מתחילה כאן</span>
@@ -54,7 +54,7 @@ export default function Hero() {
             </Button>
           </div>
 
-          <ul className="mt-2 flex w-full flex-wrap items-start gap-x-7 gap-y-5">
+          <ul className="flex w-full flex-wrap items-start gap-x-8 gap-y-6">
             {benefits.map((benefit) => (
               <li key={benefit.label} className="flex flex-col items-center gap-2">
                 <AmenityIcon icon={benefit.icon} />
