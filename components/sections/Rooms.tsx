@@ -14,7 +14,7 @@ export default function Rooms() {
           {ROOMS.map((room) => (
             <div
               key={room.id}
-              className="group overflow-hidden rounded-sm border border-gold/15 bg-background"
+              className="group overflow-hidden rounded-2xl border border-gold/25 shadow-lg shadow-black/20 bg-background"
             >
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image

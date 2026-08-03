@@ -1,4 +1,10 @@
 import { CONTACT_PLACEHOLDERS, SITE_NAME } from "@/lib/constants";
+import { buildGenericMessage, buildWhatsAppUrl, WHATSAPP_NUMBER } from "@/lib/whatsapp";
+
+const displayNumber = `0${WHATSAPP_NUMBER.slice(3)}`.replace(
+  /(\d{3})(\d{3})(\d{4})/,
+  "$1-$2-$3"
+);
 
 export default function Footer() {
   return (
@@ -14,7 +20,14 @@ export default function Footer() {
         <div className="flex flex-col gap-2 text-sm text-muted">
           <span className="text-cream">יצירת קשר</span>
           <span>טלפון: {CONTACT_PLACEHOLDERS.phone}</span>
-          <span>וואטסאפ: {CONTACT_PLACEHOLDERS.whatsapp}</span>
+          <a
+            href={buildWhatsAppUrl(buildGenericMessage())}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-gold"
+          >
+            וואטסאפ: {displayNumber}
+          </a>
           <span>אימייל: {CONTACT_PLACEHOLDERS.email}</span>
         </div>
 

@@ -23,7 +23,7 @@ export default function About() {
           {highlights.map((item) => (
             <li
               key={item}
-              className="flex items-center gap-3 rounded-sm border border-gold/15 bg-surface px-5 py-4 text-cream/90"
+              className="flex items-center gap-3 rounded-2xl border border-gold/25 shadow-lg shadow-black/20 bg-surface px-5 py-4 text-cream/90"
             >
               <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true" />
               {item}

@@ -69,7 +69,7 @@ export default function Modal({ isOpen, onClose, title, children }: Props) {
         role="dialog"
         aria-modal="true"
         aria-labelledby="modal-title"
-        className="w-full max-w-md rounded-md border border-gold/40 bg-surface p-6 shadow-2xl animate-fadeUp"
+        className="w-full max-w-md rounded-2xl border border-gold/40 bg-surface p-6 shadow-2xl animate-fadeUp"
       >
         <div className="mb-4 flex items-center justify-between">
           <h3 id="modal-title" className="text-xl text-gold">

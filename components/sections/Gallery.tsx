@@ -59,7 +59,7 @@ export default function Gallery() {
           <button
             type="button"
             onClick={() => setActiveIndex(0)}
-            className="relative col-span-1 aspect-[4/3] overflow-hidden rounded-sm md:col-span-2 md:aspect-auto md:row-span-2"
+            className="relative col-span-1 aspect-[4/3] overflow-hidden rounded-2xl md:col-span-2 md:aspect-auto md:row-span-2"
             aria-label={`הצגת תמונה מוגדלת: ${mainImage.alt}`}
           >
             <Image
@@ -77,7 +77,7 @@ export default function Gallery() {
               key={image.id}
               type="button"
               onClick={() => setActiveIndex(i + 1)}
-              className="relative aspect-[4/3] overflow-hidden rounded-sm"
+              className="relative aspect-[4/3] overflow-hidden rounded-2xl"
               aria-label={`הצגת תמונה מוגדלת: ${image.alt}`}
             >
               <Image

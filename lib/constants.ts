@@ -143,7 +143,6 @@ export const GALLERY_IMAGES = [
 
 export const CONTACT_PLACEHOLDERS = {
   phone: "[PHONE]",
-  whatsapp: "[WHATSAPP]",
   email: "[EMAIL]",
   region: "אזור בצפון הארץ",
 };

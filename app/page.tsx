@@ -2,7 +2,6 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
 import TrustBar from "@/components/sections/TrustBar";
-import AvailabilityForm from "@/components/sections/AvailabilityForm";
 import VillaStats from "@/components/sections/VillaStats";
 import About from "@/components/sections/About";
 import Rooms from "@/components/sections/Rooms";
@@ -13,6 +12,8 @@ import WhyUs from "@/components/sections/WhyUs";
 import FAQ from "@/components/sections/FAQ";
 import CTA from "@/components/sections/CTA";
 
+// אזור בדיקת הזמינות (components/sections/AvailabilityForm.tsx) מוטמע כעת
+// בתוך ה-Hero (כרטיס בצד ימין), ולא כסקשן נפרד בהמשך העמוד.
 // אזור הביקורות (components/sections/Reviews.tsx) קיים בפרויקט אך מוסתר כברירת
 // מחדל, כי אין ביקורות אמיתיות. ראו הערה בתוך הקובץ להפעלה עתידית.
 
@@ -43,7 +44,6 @@ export default function HomePage() {
       <main>
         <Hero />
         <TrustBar />
-        <AvailabilityForm />
         <VillaStats />
         <About />
         <Rooms />

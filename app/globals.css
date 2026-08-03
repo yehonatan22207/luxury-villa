@@ -3,16 +3,18 @@
 @tailwind utilities;
 
 :root {
-  --color-background: #0b0b0c;
-  --color-surface: #141414;
-  --color-gold: #c9a961;
-  --color-gold-deep: #a6813d;
-  --color-cream: #f3eee3;
-  --color-muted: #b8b2a3;
+  --color-background: #060606;
+  --color-surface: #121212;
+  --color-gold: #d4af6a;
+  --color-gold-deep: #a97f35;
+  --color-cream: #ffffff;
+  --color-muted: #b3b3b3;
 }
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  width: 100%;
 }
 
 body {
@@ -21,6 +23,13 @@ body {
   font-family: var(--font-body);
   direction: rtl;
   text-align: right;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+}
+
+img {
+  max-width: 100%;
 }
 
 h1,
@@ -35,7 +44,7 @@ h4 {
   background: linear-gradient(
     to left,
     transparent,
-    rgba(201, 169, 97, 0.5),
+    rgba(212, 175, 106, 0.6),
     transparent
   );
 }

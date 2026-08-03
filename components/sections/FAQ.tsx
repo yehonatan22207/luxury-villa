@@ -21,7 +21,7 @@ export default function FAQ() {
             const buttonId = `faq-button-${index}`;
 
             return (
-              <div key={item.question} className="rounded-sm border border-gold/15 bg-background">
+              <div key={item.question} className="rounded-2xl border border-gold/25 shadow-lg shadow-black/20 bg-background">
                 <h3>
                   <button
                     id={buttonId}

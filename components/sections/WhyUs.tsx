@@ -19,7 +19,7 @@ export default function WhyUs() {
           {reasons.map((reason) => (
             <div
               key={reason.title}
-              className="flex flex-col gap-3 rounded-sm border border-gold/15 bg-background p-6 text-center"
+              className="flex flex-col gap-3 rounded-2xl border border-gold/25 shadow-lg shadow-black/20 bg-background p-6 text-center"
             >
               <h3 className="text-lg text-gold">{reason.title}</h3>
               <p className="text-sm text-muted">{reason.description}</p>

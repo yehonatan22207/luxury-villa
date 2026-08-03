@@ -1,13 +1,13 @@
-import { CONTACT_PLACEHOLDERS } from "@/lib/constants";
+import { buildGenericMessage, buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export default function WhatsAppButton() {
   return (
     <a
-      href={`https://wa.me/${CONTACT_PLACEHOLDERS.whatsapp}`}
+      href={buildWhatsAppUrl(buildGenericMessage())}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="פנייה בוואטסאפ"
-      className="fixed bottom-24 left-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-gold text-background shadow-lg transition-transform duration-300 hover:scale-105 md:bottom-6"
+      className="fixed bottom-24 left-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-gold text-background shadow-lg shadow-black/40 transition-transform duration-300 hover:scale-105 lg:bottom-6"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"

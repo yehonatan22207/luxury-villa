@@ -38,7 +38,7 @@ export default function Reviews() {
           {EXAMPLE_REVIEWS.map((review, i) => (
             <div
               key={i}
-              className="flex flex-col gap-3 rounded-sm border border-dashed border-gold/40 bg-surface p-6"
+              className="flex flex-col gap-3 rounded-2xl border border-dashed border-gold/40 bg-surface p-6"
             >
               <span className="text-xs uppercase tracking-widest text-gold">
                 {review.name}

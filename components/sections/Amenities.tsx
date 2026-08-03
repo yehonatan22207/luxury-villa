@@ -14,7 +14,7 @@ export default function Amenities() {
           {AMENITIES.map((amenity) => (
             <div
               key={amenity.id}
-              className="flex flex-col items-start gap-3 rounded-sm border border-gold/15 bg-surface p-6"
+              className="flex flex-col items-start gap-3 rounded-2xl border border-gold/25 shadow-lg shadow-black/20 bg-surface p-6"
             >
               <AmenityIcon icon={amenity.icon} />
               <h3 className="text-lg text-cream">{amenity.title}</h3>
